@@ -1,0 +1,20 @@
+{
+  "name": "panel",
+  "package": "panel",
+  "version": "1.0.0",
+  "title": "مكتبة panel — لوحات وتطبيقات بيانات تفاعلية للغة APL",
+  "description": "لوحات وتطبيقات بيانات تفاعلية. كلمات عربية للغة APL تلف حزمة panel.",
+  "entry": "panel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "panel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "panel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-panel"
+}
